@@ -15,12 +15,6 @@
     height: 100%;
 }
 
-.nav-list::after {
-    content: '';
-    display: block;
-    clear: both;
-}
-
 .nav-list > li {
     float: left;
     position: relative;
